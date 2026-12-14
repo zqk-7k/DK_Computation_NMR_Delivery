@@ -1,0 +1,1945 @@
+{
+  "atom_rows": [
+    {
+      "atom_index_zero_based": 0,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 141.67664831640226,
+      "raw_weighted_shielding_ppm": 141.67664831640226,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 44.27839281835938,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.48806920830336215,
+      "neighbours_zero_based": [
+        1,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "atom_index_zero_based": 3,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 16.201405995486578,
+      "raw_weighted_shielding_ppm": 16.201405995486578,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 169.75363513927508,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.9874752895828991,
+      "neighbours_zero_based": [
+        1,
+        4,
+        11
+      ]
+    },
+    {
+      "atom_index_zero_based": 4,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 49.3872276711117,
+      "raw_weighted_shielding_ppm": 49.3872276711117,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 136.56781346364994,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 1.9038998002872674,
+      "neighbours_zero_based": [
+        3,
+        5,
+        15
+      ]
+    },
+    {
+      "atom_index_zero_based": 5,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 50.577153772989284,
+      "raw_weighted_shielding_ppm": 50.577153772989284,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 135.37788736177237,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.5163031271519559,
+      "neighbours_zero_based": [
+        4,
+        6,
+        16
+      ]
+    },
+    {
+      "atom_index_zero_based": 6,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 27.910555560265195,
+      "raw_weighted_shielding_ppm": 27.910555560265195,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 158.04448557449643,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.2798400889029762,
+      "neighbours_zero_based": [
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "atom_index_zero_based": 10,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 50.76713825997898,
+      "raw_weighted_shielding_ppm": 50.76713825997898,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 135.18790287478265,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.40513187316179616,
+      "neighbours_zero_based": [
+        6,
+        11,
+        17
+      ]
+    },
+    {
+      "atom_index_zero_based": 11,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 47.652628109886464,
+      "raw_weighted_shielding_ppm": 47.652628109886464,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 138.3024130248752,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 2.3023207019774365,
+      "neighbours_zero_based": [
+        10,
+        3,
+        18
+      ]
+    },
+    {
+      "atom_index_zero_based": 12,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 28.526644329136165,
+      "raw_weighted_shielding_ppm": 28.446072048764712,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 2.8228744478456633,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.29532105932948977,
+      "neighbours_zero_based": [
+        0
+      ]
+    },
+    {
+      "atom_index_zero_based": 13,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 28.526644329136165,
+      "raw_weighted_shielding_ppm": 28.667725249038558,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 2.8228744478456633,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.15668171383888807,
+      "neighbours_zero_based": [
+        0
+      ]
+    },
+    {
+      "atom_index_zero_based": 14,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 28.526644329136165,
+      "raw_weighted_shielding_ppm": 28.466135689605224,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 2.8228744478456633,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.25633945292518545,
+      "neighbours_zero_based": [
+        0
+      ]
+    },
+    {
+      "atom_index_zero_based": 15,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.717653578487624,
+      "raw_weighted_shielding_ppm": 22.717653578487624,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.631865198494204,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.2734301243142163,
+      "neighbours_zero_based": [
+        4
+      ]
+    },
+    {
+      "atom_index_zero_based": 16,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.36428379981367,
+      "raw_weighted_shielding_ppm": 22.36428379981367,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.985234977168158,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.10095580729642921,
+      "neighbours_zero_based": [
+        5
+      ]
+    },
+    {
+      "atom_index_zero_based": 17,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.422090402204855,
+      "raw_weighted_shielding_ppm": 22.422090402204855,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.927428374776973,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.08988149043249555,
+      "neighbours_zero_based": [
+        10
+      ]
+    },
+    {
+      "atom_index_zero_based": 18,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.43208306219815,
+      "raw_weighted_shielding_ppm": 22.43208306219815,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.917435714783679,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.43472358180561127,
+      "neighbours_zero_based": [
+        11
+      ]
+    }
+  ],
+  "spectrum_atom_rows": [
+    {
+      "atom_index_zero_based": 0,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 141.67664831640226,
+      "raw_weighted_shielding_ppm": 141.67664831640226,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 44.27839281835938,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.48806920830336215,
+      "neighbours_zero_based": [
+        1,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "atom_index_zero_based": 3,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 16.201405995486578,
+      "raw_weighted_shielding_ppm": 16.201405995486578,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 169.75363513927508,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.9874752895828991,
+      "neighbours_zero_based": [
+        1,
+        4,
+        11
+      ]
+    },
+    {
+      "atom_index_zero_based": 4,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 49.3872276711117,
+      "raw_weighted_shielding_ppm": 49.3872276711117,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 136.56781346364994,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 1.9038998002872674,
+      "neighbours_zero_based": [
+        3,
+        5,
+        15
+      ]
+    },
+    {
+      "atom_index_zero_based": 5,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 50.577153772989284,
+      "raw_weighted_shielding_ppm": 50.577153772989284,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 135.37788736177237,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.5163031271519559,
+      "neighbours_zero_based": [
+        4,
+        6,
+        16
+      ]
+    },
+    {
+      "atom_index_zero_based": 6,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 27.910555560265195,
+      "raw_weighted_shielding_ppm": 27.910555560265195,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 158.04448557449643,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.2798400889029762,
+      "neighbours_zero_based": [
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "atom_index_zero_based": 10,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 50.76713825997898,
+      "raw_weighted_shielding_ppm": 50.76713825997898,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 135.18790287478265,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.40513187316179616,
+      "neighbours_zero_based": [
+        6,
+        11,
+        17
+      ]
+    },
+    {
+      "atom_index_zero_based": 11,
+      "element": "C",
+      "nucleus": "13C",
+      "shielding_ppm": 47.652628109886464,
+      "raw_weighted_shielding_ppm": 47.652628109886464,
+      "reference_shielding_ppm": 185.95504113476164,
+      "shift_ppm": 138.3024130248752,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 2.3023207019774365,
+      "neighbours_zero_based": [
+        10,
+        3,
+        18
+      ]
+    },
+    {
+      "atom_index_zero_based": 12,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 28.526644329136165,
+      "raw_weighted_shielding_ppm": 28.446072048764712,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 2.8228744478456633,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.29532105932948977,
+      "neighbours_zero_based": [
+        0
+      ]
+    },
+    {
+      "atom_index_zero_based": 13,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 28.526644329136165,
+      "raw_weighted_shielding_ppm": 28.667725249038558,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 2.8228744478456633,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.15668171383888807,
+      "neighbours_zero_based": [
+        0
+      ]
+    },
+    {
+      "atom_index_zero_based": 14,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 28.526644329136165,
+      "raw_weighted_shielding_ppm": 28.466135689605224,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 2.8228744478456633,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.25633945292518545,
+      "neighbours_zero_based": [
+        0
+      ]
+    },
+    {
+      "atom_index_zero_based": 15,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.717653578487624,
+      "raw_weighted_shielding_ppm": 22.717653578487624,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.631865198494204,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.2734301243142163,
+      "neighbours_zero_based": [
+        4
+      ]
+    },
+    {
+      "atom_index_zero_based": 16,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.36428379981367,
+      "raw_weighted_shielding_ppm": 22.36428379981367,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.985234977168158,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.10095580729642921,
+      "neighbours_zero_based": [
+        5
+      ]
+    },
+    {
+      "atom_index_zero_based": 17,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.422090402204855,
+      "raw_weighted_shielding_ppm": 22.422090402204855,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.927428374776973,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.08988149043249555,
+      "neighbours_zero_based": [
+        10
+      ]
+    },
+    {
+      "atom_index_zero_based": 18,
+      "element": "H",
+      "nucleus": "1H",
+      "shielding_ppm": 22.43208306219815,
+      "raw_weighted_shielding_ppm": 22.43208306219815,
+      "reference_shielding_ppm": 31.349518776981828,
+      "shift_ppm": 8.917435714783679,
+      "exchangeable_H": false,
+      "sigma_weighted_sd_ppm": 0.43472358180561127,
+      "neighbours_zero_based": [
+        11
+      ]
+    }
+  ],
+  "j_pairs": [
+    {
+      "atom_i_zero_based": 12,
+      "atom_j_zero_based": 13,
+      "J_Hz": -13.504675123426216,
+      "raw_weighted_J_Hz": -13.002596567533725,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 12,
+      "atom_j_zero_based": 14,
+      "J_Hz": -13.504675123426216,
+      "raw_weighted_J_Hz": -14.17223476599976,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 12,
+      "atom_j_zero_based": 15,
+      "J_Hz": 0.06182834028888931,
+      "raw_weighted_J_Hz": 0.058127022974307364,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 12,
+      "atom_j_zero_based": 16,
+      "J_Hz": 0.04627313653757007,
+      "raw_weighted_J_Hz": -0.011575175511864494,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 12,
+      "atom_j_zero_based": 17,
+      "J_Hz": 0.038801744791388405,
+      "raw_weighted_J_Hz": 0.03201503994371215,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 12,
+      "atom_j_zero_based": 18,
+      "J_Hz": 0.07820882391114663,
+      "raw_weighted_J_Hz": 0.16390941044325402,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 13,
+      "atom_j_zero_based": 14,
+      "J_Hz": -13.504675123426216,
+      "raw_weighted_J_Hz": -13.339194036745164,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 13,
+      "atom_j_zero_based": 15,
+      "J_Hz": 0.06182834028888931,
+      "raw_weighted_J_Hz": 0.10349219133813997,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 13,
+      "atom_j_zero_based": 16,
+      "J_Hz": 0.04627313653757007,
+      "raw_weighted_J_Hz": 0.06610249787839326,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 13,
+      "atom_j_zero_based": 17,
+      "J_Hz": 0.038801744791388405,
+      "raw_weighted_J_Hz": 0.03705175578627211,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 13,
+      "atom_j_zero_based": 18,
+      "J_Hz": 0.07820882391114663,
+      "raw_weighted_J_Hz": 0.05275414381424785,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 14,
+      "atom_j_zero_based": 15,
+      "J_Hz": 0.06182834028888931,
+      "raw_weighted_J_Hz": 0.023865806554220596,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 14,
+      "atom_j_zero_based": 16,
+      "J_Hz": 0.04627313653757007,
+      "raw_weighted_J_Hz": 0.08429208724618147,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 14,
+      "atom_j_zero_based": 17,
+      "J_Hz": 0.038801744791388405,
+      "raw_weighted_J_Hz": 0.04733843864418096,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 14,
+      "atom_j_zero_based": 18,
+      "J_Hz": 0.07820882391114663,
+      "raw_weighted_J_Hz": 0.017962917475937982,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 15,
+      "atom_j_zero_based": 16,
+      "J_Hz": 10.321056994882715,
+      "raw_weighted_J_Hz": 10.321056994882715,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 15,
+      "atom_j_zero_based": 17,
+      "J_Hz": 0.7868635753598455,
+      "raw_weighted_J_Hz": 0.7868635753598455,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 15,
+      "atom_j_zero_based": 18,
+      "J_Hz": 1.8221749621182033,
+      "raw_weighted_J_Hz": 1.8221749621182033,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 16,
+      "atom_j_zero_based": 17,
+      "J_Hz": 2.3833234966566104,
+      "raw_weighted_J_Hz": 2.3833234966566104,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 16,
+      "atom_j_zero_based": 18,
+      "J_Hz": 0.8131384524779117,
+      "raw_weighted_J_Hz": 0.8131384524779117,
+      "touches_exchangeable_H": false
+    },
+    {
+      "atom_i_zero_based": 17,
+      "atom_j_zero_based": 18,
+      "J_Hz": 10.392356143037937,
+      "raw_weighted_J_Hz": 10.392356143037937,
+      "touches_exchangeable_H": false
+    }
+  ],
+  "warnings": [
+    "UNVALIDATED_EXPLORATORY_CANDIDATE: no approved J-method selection or sampling-accuracy claim.",
+    "CALCULATED MODEL, NOT EXPERIMENTAL DATA; no accuracy guarantee.",
+    "Each composition, species and J method remains a separate result; no pooled or spliced spectra.",
+    "18O mass alone does not predict an experimental isotope chemical shift.",
+    "Conformer SD is dispersion, not a prediction error bar; linewidths are display assumptions.",
+    "Fast CH3 rotation assumed; CH2 protons never merged; exchangeable-H J excluded from coherent splitting."
+  ],
+  "metadata": {
+    "status": "UNVALIDATED_EXPLORATORY_CANDIDATE",
+    "notice": "CALCULATED_NOT_EXPERIMENTAL",
+    "species_id": "F2_S19_rep_R__DMSO",
+    "compound_id": "F2_S19",
+    "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+    "solvent": "DMSO",
+    "temperature_K": 298.15,
+    "protocol_hash": "506b752fd26a303f",
+    "j_method": "PBE0_pcJ2",
+    "shielding_method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+    "j_method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+    "conformer_ids": [
+      "g856967f87a_f0008",
+      "g856967f87a_f0002",
+      "g856967f87a_f0006",
+      "g856967f87a_f0005",
+      "g856967f87a_f0001",
+      "g856967f87a_f0007",
+      "g856967f87a_f0003",
+      "gcf3427e528_f0004",
+      "gcf3427e528_f0002",
+      "gcf3427e528_f0001"
+    ],
+    "weights": [
+      0.14676847582892674,
+      0.13104234232291698,
+      0.1274277169192184,
+      0.12011640005669422,
+      0.11371851511561568,
+      0.09989315759367613,
+      0.095299402944219,
+      0.06895933505197675,
+      0.04861102181207152,
+      0.04816363235468463
+    ],
+    "reference_conformer_ids": [
+      "gd19e73a760_f0003",
+      "gd19e73a760_f0002",
+      "g3c9cd2a91f_f0001",
+      "gd19e73a760_f0001",
+      "gd19e73a760_f0004",
+      "g3c9cd2a91f_f0002"
+    ],
+    "reference_weights": [
+      0.2568314889407566,
+      0.24024619018363325,
+      0.16819318882450718,
+      0.12070452255054119,
+      0.11329195708902634,
+      0.1007326524115354
+    ],
+    "reference_shieldings_ppm": {
+      "H": 31.349518776981828,
+      "C": 185.95504113476164
+    },
+    "reference_model": "own complete TMS ensemble, same scenario/method/temperature",
+    "source": {
+      "ensemble_path": "ensembles/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/ensemble.json",
+      "ensemble_sha256": "e10aab8ec4a136e5b79accc425cf4e20a7980d3e433b38c42fc7417ab06d5426",
+      "atom_map_sha256": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233"
+    },
+    "reference_source": {
+      "ensemble_path": "ensembles/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/ensemble.json",
+      "ensemble_sha256": "e3d1e5ba721c577d7e4739ebbab06869e375b5c3ffbf42f673bff7fc318adaa4",
+      "atom_map_sha256": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28"
+    },
+    "methyl_groups_zero_based": [
+      [
+        12,
+        13,
+        14
+      ]
+    ],
+    "sampling_convergence_established": false,
+    "reference_sampling_convergence_established": false,
+    "benchmark_approval": null,
+    "convergence_approval": null,
+    "human_reviewed_approximations": [],
+    "ensemble_snapshot": {
+      "target": {
+        "species_id": "F2_S19_rep_R__DMSO",
+        "compound_id": "F2_S19",
+        "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+        "protocol_hash": "506b752fd26a303f",
+        "solvent": "DMSO",
+        "charge": 0,
+        "multiplicity": 1,
+        "temperature_K": 298.15,
+        "atom_map": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/atom_map.json",
+        "atom_map_sha256": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+        "conformers": [
+          {
+            "id": "g856967f87a_f0008",
+            "weight": 0.14676847582892674,
+            "G_Eh": -2131.14494908,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0008",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0008",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0008"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "g856967f87a_f0002",
+            "weight": 0.13104234232291698,
+            "G_Eh": -2131.14484207,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0002",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0002",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0002"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "g856967f87a_f0006",
+            "weight": 0.1274277169192184,
+            "G_Eh": -2131.14481566,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0006",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0006",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0006"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "g856967f87a_f0005",
+            "weight": 0.12011640005669422,
+            "G_Eh": -2131.14475987,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0005",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0005",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0005"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "g856967f87a_f0001",
+            "weight": 0.11371851511561568,
+            "G_Eh": -2131.14470819,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0001",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0001",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0001"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "g856967f87a_f0007",
+            "weight": 0.09989315759367613,
+            "G_Eh": -2131.1445858,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0007",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0007",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0007"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "g856967f87a_f0003",
+            "weight": 0.095299402944219,
+            "G_Eh": -2131.14454135,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g856967f87a_f0003",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0003",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0003"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "gcf3427e528_f0004",
+            "weight": 0.06895933505197675,
+            "G_Eh": -2131.1442359,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gcf3427e528_f0004",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gcf3427e528_f0004",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/gcf3427e528_f0004"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "gcf3427e528_f0002",
+            "weight": 0.04861102181207152,
+            "G_Eh": -2131.14390575,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gcf3427e528_f0002",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gcf3427e528_f0002",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/gcf3427e528_f0002"
+            },
+            "no_j_policy": null
+          },
+          {
+            "id": "gcf3427e528_f0001",
+            "weight": 0.04816363235468463,
+            "G_Eh": -2131.14389702,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gcf3427e528_f0001",
+            "shielding_job": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gcf3427e528_f0001",
+            "j_jobs": {
+              "PBE0_pcJ2": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/gcf3427e528_f0001"
+            },
+            "no_j_policy": null
+          }
+        ],
+        "optfreq_gate": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq_gate.json",
+        "optfreq_gate_sha256": "88e5b69381599fa4023c88a156c63cb59dd6c9755d95259857b5f0372cc20cc4",
+        "import_index_sha256": "ead915dbb19ad1645ccc7c7aa5c2ae061c9fbdff7fb0613738ed089b9990f28f",
+        "import_index_snapshot": {
+          "species_id": "F2_S19_rep_R__DMSO",
+          "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+          "sources": [
+            {
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "species_id": "F2_S19_rep_R__DMSO",
+              "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+              "source_receipt_sha256": "dca32c43dcb536dd39ed4274717a88436bfd0ee206d26f4c0f8f93dc034f0ced",
+              "goat_output_sha256": "62780d4cf516aae0be45356d9f448cf9da7bdd2bdb14b60dc6d94da329755a2e",
+              "ensemble_sha256": "90424f5f0730716115c05fafb140205b77c1014eb14ac7806e81c477e02ec5fa",
+              "atom_map_sha256": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+              "cluster_mol_sha256": "5f0f364961abd3a044dbf2db69642fcdddfdc717ad2c40e7619c0ef4368e8944",
+              "review": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/source_856967f87a/review.json",
+              "review_sha256": "90db0147cbb85c5f7a86d6449d01b64d84ae98cd52edb4df5928c2ccea374e6c",
+              "sampling_review_claim": false,
+              "review_type": "AUTOMATIC_MACHINE_SCREEN_NOT_HUMAN_APPROVAL"
+            },
+            {
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "species_id": "F2_S19_rep_R__DMSO",
+              "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+              "source_receipt_sha256": "f81ded33f040deda5fbe0c118b6aa1539c4186a87d3e992720749e332229db50",
+              "goat_output_sha256": "95168577895142345ac1fa1980b1df4250d7af2ec0ab19721b0990c59e04b3f9",
+              "ensemble_sha256": "1286483a3d571be79f6cb78a9936cb6576db332424ca13f2dde150925e5bb52c",
+              "atom_map_sha256": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+              "cluster_mol_sha256": "4d3cf518186d11f3688b766622235e345628cef0c4b8544a350065a88b5c7340",
+              "review": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/source_cf3427e528/review.json",
+              "review_sha256": "a872992e6a5b5725e14a9efaebdcb0ba7829034f78271b00218183216dd31ac4",
+              "sampling_review_claim": false,
+              "review_type": "AUTOMATIC_MACHINE_SCREEN_NOT_HUMAN_APPROVAL"
+            }
+          ],
+          "conformers": [
+            {
+              "id": "g856967f87a_f0001",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 1,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0001.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0001.mol",
+              "xyz_sha256": "1a5b64c0c6c3ba195e16c551e043d71fdf6ebac7944b9c353a89f79e07985a11",
+              "mol_sha256": "a016dfc93762301979e7f0f156a5583ed6129d43029040961cc1f8842517772f",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g856967f87a_f0002",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 2,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0002.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0002.mol",
+              "xyz_sha256": "22987aeb23538095b3ff05c5a9317cb1f2b82e8f865851413e959403d8140a89",
+              "mol_sha256": "de51b15a71e8f4f50b7f49e24cba0ff267ebf2d998282fb7d11de07d071f2404",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g856967f87a_f0003",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 3,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0003.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0003.mol",
+              "xyz_sha256": "9ba9d5223fd51047ddf2eda9dd2f91772809a0a61a210396ac970ce8ebed4b91",
+              "mol_sha256": "a77ecb0fad564445ccd1e0e0f5e83dde30d80f2752a1c678f42dd6fcbd1705cc",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g856967f87a_f0005",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 5,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0005.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0005.mol",
+              "xyz_sha256": "ece7c64e86e855faa083dae61356e354107155ad851c9d8f5aad83c74efe365c",
+              "mol_sha256": "25b98c03d2b570a1e8f96e63f4c4bf31446431fdcf2d7e36fe5513d576a75e4e",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g856967f87a_f0006",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 6,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0006.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0006.mol",
+              "xyz_sha256": "aa95f27d94ae4493b7552b0f9f50a5a69994df6a5e31fdfb370f497c6c99f96a",
+              "mol_sha256": "da0e471a6e86e984b3ae47de6254e6ec35d3203068879027f59c52b955b0784f",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g856967f87a_f0007",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 7,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0007.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0007.mol",
+              "xyz_sha256": "1f3304d817ca6a50a3cc8f8c154f1c0dda3e42d4b5670ac170e10d0d4ad5410d",
+              "mol_sha256": "57e7116f5a497934feda6d3d3a28eefede2289e62c2598c03c2696c68a2dd992",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g856967f87a_f0008",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s03",
+              "frame_index_one_based": 8,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0008.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/g856967f87a_f0008.mol",
+              "xyz_sha256": "6f61e25e34677f8d883f86684908df58a97961df281ed388cf3d1b5c74266d14",
+              "mol_sha256": "203ccc89a7697c2fa8397616f23ba452fbd66975e5e0d3bd2955889d1d072c59",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gcf3427e528_f0001",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "frame_index_one_based": 1,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/gcf3427e528_f0001.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/gcf3427e528_f0001.mol",
+              "xyz_sha256": "a5298c5cd3a841080d1c60a906c806297d20164a0902bf789b880026fc324717",
+              "mol_sha256": "c940f9046bf396dc497e0cd95330d6738812aecad0fd350ec65f9fab63ccd898",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gcf3427e528_f0002",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "frame_index_one_based": 2,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/gcf3427e528_f0002.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/gcf3427e528_f0002.mol",
+              "xyz_sha256": "96bb9f639978692e07fd5f50cce5aa4ccd297c18ee70f83f16c3dc04e038a3cb",
+              "mol_sha256": "c1d2ba0eaaa1dabd91f5c2298b4e723661582de88ad7e5f7cf351a66f8a4af67",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gcf3427e528_f0004",
+              "goat_job_id": "F2_S19_rep_R__DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "frame_index_one_based": 4,
+              "xyz": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/gcf3427e528_f0004.xyz",
+              "mol": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/gcf3427e528_f0004.mol",
+              "xyz_sha256": "4340dbd310c723d5565f8723c5a25656a8f1f598fa138648427b0f3b7d01856d",
+              "mol_sha256": "3c0378a31cdb47dc09d42c4024477a2a310294a548143673ad6c92297a84fb51",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            }
+          ],
+          "atom_map": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/atom_map.json",
+          "atom_map_sha256": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "automatic_selection": "imports/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/automatic_selection.json",
+          "automatic_selection_sha256": "f2f8c4637f5bd03a73942e5b7712ca91d3138d78a5839da845b325da92b1794f",
+          "sampling_convergence_established": false,
+          "sampling_status": "NOT_ESTABLISHED_BY_AUTOMATIC_SCREENING",
+          "human_review_completed": false
+        },
+        "reference_ensemble": "ensembles/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/ensemble.json",
+        "sampling_convergence_established": false,
+        "stable_target_exception": null,
+        "sampling_review_claims": [
+          false,
+          false
+        ],
+        "sampling_review_claim": false,
+        "selection_review_type": "AUTOMATIC_MACHINE_SCREEN_NOT_HUMAN_APPROVAL",
+        "human_selection_review_completed": false,
+        "weight_model": "Native final ORCA qRRHO G; fixed composition; screened unique basins; degeneracy=1",
+        "duplicates": [],
+        "warnings": [
+          "Sampling convergence not established by import or successful DFT.",
+          "Internal solvent automorphisms and conformer degeneracy require scientific review."
+        ]
+      },
+      "reference": {
+        "species_id": "TMS_DMSO",
+        "compound_id": "TMS",
+        "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+        "protocol_hash": "506b752fd26a303f",
+        "solvent": "DMSO",
+        "charge": 0,
+        "multiplicity": 1,
+        "temperature_K": 298.15,
+        "atom_map": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/atom_map.json",
+        "atom_map_sha256": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+        "conformers": [
+          {
+            "id": "gd19e73a760_f0003",
+            "weight": 0.2568314889407566,
+            "G_Eh": -1631.11083265,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gd19e73a760_f0003",
+            "shielding_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0003",
+            "j_jobs": {
+              "PBE0_pcJ2": null
+            },
+            "no_j_policy": "TMS_REFERENCE"
+          },
+          {
+            "id": "gd19e73a760_f0002",
+            "weight": 0.24024619018363325,
+            "G_Eh": -1631.11076962,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gd19e73a760_f0002",
+            "shielding_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0002",
+            "j_jobs": {
+              "PBE0_pcJ2": null
+            },
+            "no_j_policy": "TMS_REFERENCE"
+          },
+          {
+            "id": "g3c9cd2a91f_f0001",
+            "weight": 0.16819318882450718,
+            "G_Eh": -1631.11043297,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g3c9cd2a91f_f0001",
+            "shielding_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g3c9cd2a91f_f0001",
+            "j_jobs": {
+              "PBE0_pcJ2": null
+            },
+            "no_j_policy": "TMS_REFERENCE"
+          },
+          {
+            "id": "gd19e73a760_f0001",
+            "weight": 0.12070452255054119,
+            "G_Eh": -1631.11011972,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gd19e73a760_f0001",
+            "shielding_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0001",
+            "j_jobs": {
+              "PBE0_pcJ2": null
+            },
+            "no_j_policy": "TMS_REFERENCE"
+          },
+          {
+            "id": "gd19e73a760_f0004",
+            "weight": 0.11329195708902634,
+            "G_Eh": -1631.11005988,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/gd19e73a760_f0004",
+            "shielding_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0004",
+            "j_jobs": {
+              "PBE0_pcJ2": null
+            },
+            "no_j_policy": "TMS_REFERENCE"
+          },
+          {
+            "id": "g3c9cd2a91f_f0002",
+            "weight": 0.1007326524115354,
+            "G_Eh": -1631.10994894,
+            "scientific_review": null,
+            "optfreq_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq/g3c9cd2a91f_f0002",
+            "shielding_job": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g3c9cd2a91f_f0002",
+            "j_jobs": {
+              "PBE0_pcJ2": null
+            },
+            "no_j_policy": "TMS_REFERENCE"
+          }
+        ],
+        "optfreq_gate": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/optfreq_gate.json",
+        "optfreq_gate_sha256": "3c85970ebf5dfd4d2b630927a35373ee0b6d8222a5d5937daf976f61fe4d437a",
+        "import_index_sha256": "c9df52b8563944481f3e2d0cedc19fe2d293c4a22ddb083ec97e9a1f2b431263",
+        "import_index_snapshot": {
+          "species_id": "TMS_DMSO",
+          "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+          "sources": [
+            {
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "species_id": "TMS_DMSO",
+              "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+              "source_receipt_sha256": "b2a90569fc0c584f7948ef58387a0905fb927def3446a82c67afafc3f62d2a90",
+              "goat_output_sha256": "d9e10da46d1fcd2ab5472d0d9e3829bb931b5c33931291249d5e6efb173b78f2",
+              "ensemble_sha256": "ef0f22c7670624b401b3a5c9723fc84ce523e9cf9713f0ed65a3f9700d2fd0ff",
+              "atom_map_sha256": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+              "cluster_mol_sha256": "b80270ad4ff328751cdcc54a261ba8797e6b77528c188051438f9c5d808ae5a0",
+              "review": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/source_3c9cd2a91f/review.json",
+              "review_sha256": "2bcd3c0074cfa373125bf84f394ca025605442722cd271cb401d953de7d30360",
+              "sampling_review_claim": false,
+              "review_type": "AUTOMATIC_MACHINE_SCREEN_NOT_HUMAN_APPROVAL"
+            },
+            {
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s07",
+              "species_id": "TMS_DMSO",
+              "scenario_id": "DMSO_02_W01_trace_water_sensitivity",
+              "source_receipt_sha256": "a0368502d25fecf46c31dcc3f72973f569c9613794563447c53a72cde7fa43ca",
+              "goat_output_sha256": "366340f00d0ca9137a73381a9cc39dd6b347bbcf81fa5745e34e91cff40b2c9e",
+              "ensemble_sha256": "efc60db562cc540d378d37465e1592013b190c0ea38247f836e8034ded01c415",
+              "atom_map_sha256": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+              "cluster_mol_sha256": "c0500724ffe008393bdf85d368a608a5151833e923633cb066e763d7af4c241a",
+              "review": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/source_d19e73a760/review.json",
+              "review_sha256": "b093550b2dfa24b693d0d8ee0005a9b2e9e443981c7704a463b116b18b8fbde9",
+              "sampling_review_claim": false,
+              "review_type": "AUTOMATIC_MACHINE_SCREEN_NOT_HUMAN_APPROVAL"
+            }
+          ],
+          "conformers": [
+            {
+              "id": "g3c9cd2a91f_f0001",
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "frame_index_one_based": 1,
+              "xyz": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/g3c9cd2a91f_f0001.xyz",
+              "mol": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/g3c9cd2a91f_f0001.mol",
+              "xyz_sha256": "244dd0bf527285288b0c7cfd6b6c7315a05f140a0ca43824971c25c655d87824",
+              "mol_sha256": "43ddb5f99bef007214a0bdeb200375daedc50349db76463e6bdfbe498524401d",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "g3c9cd2a91f_f0002",
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s06",
+              "frame_index_one_based": 2,
+              "xyz": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/g3c9cd2a91f_f0002.xyz",
+              "mol": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/g3c9cd2a91f_f0002.mol",
+              "xyz_sha256": "28951c40d61a3b53b6d699b1691dd3ac6190961611caa508bfc1d51c6dd15005",
+              "mol_sha256": "aff0ea2d15d6e717d4abcce0d395e9b5c5e241301a71be2f296f41250535aa10",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gd19e73a760_f0001",
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s07",
+              "frame_index_one_based": 1,
+              "xyz": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0001.xyz",
+              "mol": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0001.mol",
+              "xyz_sha256": "37708fa45150b9e45ada039e68ef14a3a81714caae74dc469e723ac0d2488434",
+              "mol_sha256": "ad7f370d6925e2a276ef1e0d0d994c7d7f6e14695e61c71e008fde574461ed52",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gd19e73a760_f0002",
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s07",
+              "frame_index_one_based": 2,
+              "xyz": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0002.xyz",
+              "mol": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0002.mol",
+              "xyz_sha256": "ca366e4d61666ebd8ba2c8fe055dc57c669aa99fc6cf2fd4d2c517f6021011fc",
+              "mol_sha256": "fedfc782471fa0e8f452b4af40817a3840f85e0a98896fba929cc2c7e5457e77",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gd19e73a760_f0003",
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s07",
+              "frame_index_one_based": 3,
+              "xyz": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0003.xyz",
+              "mol": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0003.mol",
+              "xyz_sha256": "e7cde31b7df2bf63bda4fe4b5b44a125a0bf4e829b6d64505d1a4a0b8ca7f297",
+              "mol_sha256": "de18bf1f5c3449012ad42eafc0a022e1068dd6532fa674ac555c0dc662da6919",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            },
+            {
+              "id": "gd19e73a760_f0004",
+              "goat_job_id": "TMS_DMSO__DMSO_02_W01_trace_water_sensitivity__s07",
+              "frame_index_one_based": 4,
+              "xyz": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0004.xyz",
+              "mol": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/gd19e73a760_f0004.mol",
+              "xyz_sha256": "ae0748687dd1fc2342d0b39464d974153fb00a25edcfc2743ae887b8fc6f8c5a",
+              "mol_sha256": "9543c6cddafaf408419e17cb8c4cfe76a8d877262eff53cd9775012f733d0be0",
+              "selection_status": "AUTOMATIC_SCREENED_CANDIDATE_FOR_DFT",
+              "human_review_completed": false,
+              "review_required": true
+            }
+          ],
+          "atom_map": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/atom_map.json",
+          "atom_map_sha256": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "automatic_selection": "imports/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/automatic_selection.json",
+          "automatic_selection_sha256": "11ee075c63d2c54acf97a5d7b055dc9562883cc63a9b06319883b81924316d10",
+          "sampling_convergence_established": false,
+          "sampling_status": "NOT_ESTABLISHED_BY_AUTOMATIC_SCREENING",
+          "human_review_completed": false
+        },
+        "reference_ensemble": "ensembles/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/ensemble.json",
+        "sampling_convergence_established": false,
+        "stable_target_exception": null,
+        "sampling_review_claims": [
+          false,
+          false
+        ],
+        "sampling_review_claim": false,
+        "selection_review_type": "AUTOMATIC_MACHINE_SCREEN_NOT_HUMAN_APPROVAL",
+        "human_selection_review_completed": false,
+        "weight_model": "Native final ORCA qRRHO G; fixed composition; screened unique basins; degeneracy=1",
+        "duplicates": [],
+        "warnings": [
+          "Sampling convergence not established by import or successful DFT.",
+          "Internal solvent automorphisms and conformer degeneracy require scientific review."
+        ]
+      }
+    },
+    "provenance": [
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0008",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "2245d63d09f4f51b5328fc62ad7be90d45446661e12ebf01773754ced13e6389",
+        "output_sha256": "dac8a828168520568ccd9e1c880805527f64357c43635725b6015b75c788f7ec",
+        "receipt_sha256": "621beb334e78c38622cdef4c04408f7d177f23636b44a7d7334ea5715f8362be",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "fa0cfede22be5e8766f373410e4842670768dd14986ad8c5e8a7ad7528933c4c",
+          "input_structure.mol": "ba1d0e0f7e16d2f369226e35575dfba10897c14e90e66682c9ed561e4ed18ba4",
+          "job.inp": "2ca4f7b71b7a79fa38aadade8bf9eb3542906f3165a15e5f4c9a0f83a2f3f096",
+          "job.json": "2245d63d09f4f51b5328fc62ad7be90d45446661e12ebf01773754ced13e6389"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "2ec297ec38c1b253542f31025db02d6e9460a6736c0fa3b1980b529ef4d40c26",
+          "job.stderr": "0a3dbbb8f0e41eda63bba437c5d57162aed9f1ae1ad9c79c84cfc2bc09798e53",
+          "job.cpcm_corr": "8266396a96bc6df8a22fffbc5545f0fbce5d54383cbb72f012a2e6729c758578",
+          "job.densities": "08c84f79329bf97a9474108dc30b9c3a9082fec4ab780a64486be1d7d0f939df",
+          "job.property.txt": "1d0c925f34c5c21aefe13883f8f8f44ab675776f297ff6c7440b0a87c78e8611",
+          "job.densitiesinfo": "aa567349a286cb6b98246fe75dbe34fa1cae8ac7fa9ef249f1a5bf192206d080",
+          "job.gbw": "8bb7e7561707354885f2967cd98626655ce8960ca0c0945894784bbea4fda3b5",
+          "job.out": "dac8a828168520568ccd9e1c880805527f64357c43635725b6015b75c788f7ec"
+        },
+        "property_sha256": "1d0c925f34c5c21aefe13883f8f8f44ab675776f297ff6c7440b0a87c78e8611"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0002",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "6821bcb92bc5600ef64b0e646859fbe746ccc498d6ce5f4380b02d3c0c898c1e",
+        "output_sha256": "f31c9d391bd5e3fcda2ef116fddb644aece664e8651a5ef437269a417880af7a",
+        "receipt_sha256": "e949bcb8a19cc74ddc2283bb0f47842ecfd230204b691f4077b940e8583ca152",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "72221661de752c2fe880e37970778ef1b515781537950eff8d8b2d215eeec09b",
+          "input_structure.mol": "fcee142469e3c16cc7bdf3a81f259e80b07d8c63b9910433304b3e3fd49d17ac",
+          "job.inp": "189505bf1f610d2692242c48a9f57a9da60ea383901643dc6679772d691fd860",
+          "job.json": "6821bcb92bc5600ef64b0e646859fbe746ccc498d6ce5f4380b02d3c0c898c1e"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "7f969d08d0132a5f0b0c7a0f20cfd8db6e46f500d54f65670c10b51d508b3aa3",
+          "job.stderr": "759a24efe4f2ca782399e58987b64341eb6c2826920f0e7b8ec65857ed8c333e",
+          "job.cpcm_corr": "7089a5bcee6b690725515a44caa1f0bc1eb99659e45b8c1418a0589a410efc03",
+          "job.densities": "f37dec8e2da884b30c42809a022d8a21d2b4d2ef2be06ca6c138070aa2922bef",
+          "job.property.txt": "ebc483768dfa8c021d7b89b51237ec4dd52704001b9bcf5285404d8443246f4e",
+          "job.densitiesinfo": "e0250a898b998e5835003071121b3c2dba63b62f60f8a46ec312651ed8b45e90",
+          "job.gbw": "3435e6a061f9894d417dfe15d737cbc16127e9e0c2ea0e7facfc275962434a9e",
+          "job.out": "f31c9d391bd5e3fcda2ef116fddb644aece664e8651a5ef437269a417880af7a"
+        },
+        "property_sha256": "ebc483768dfa8c021d7b89b51237ec4dd52704001b9bcf5285404d8443246f4e"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0006",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "bf6ebc3eef6bb3b78c50c600aec6408143e128de718e5c50d77e0989e94d1ac8",
+        "output_sha256": "690b1ed696077e94326816bd6a60e6da4bb4a8bbae508177646e58a828e6471e",
+        "receipt_sha256": "f36ad7744684a6e2d7cc683771e6e22e761ff8ac3343d6850886289b676ea211",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "02593d5fe62858ef02d5968fd54d9e7887c379618824062679f87dca3b4abdaf",
+          "input_structure.mol": "6186211bb4a57b29c983fe3ef0f1d6743abb969336d6b8772204ad63611ca82f",
+          "job.inp": "9fc45d81db51bc8dbde1297cf0c792ea56b17548c1bb9d5c295bee5be5d24ae4",
+          "job.json": "bf6ebc3eef6bb3b78c50c600aec6408143e128de718e5c50d77e0989e94d1ac8"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "a0757da031287e2775cfe2bb96b870d05ad108758cb0a33cf1e8ad5e8a232042",
+          "job.stderr": "0e79cb7b0d4ad87e51f7c9f5c75b634d1e65393e3512860fe72fe74ecb94f4e8",
+          "job.cpcm_corr": "6bf47da20e82c4672d9535fc5671b37fdb3b8b1693702c164342031b83d816a8",
+          "job.densities": "887039cf91c01e3a88e7a80917720f5d527f1a40385e7d2976fdbe657afce0c6",
+          "job.property.txt": "63184b0eadf682b4f3ad647c6c6163adce25becbe31e813883e35db420389357",
+          "job.densitiesinfo": "6d399ed26907215065f80e34f944345e0b8af89371c6467df90fc1a990014e47",
+          "job.gbw": "f01ad5eeb552f43a561282d2d25e3e06f7ec66b05408229e430bc97ca4c06004",
+          "job.out": "690b1ed696077e94326816bd6a60e6da4bb4a8bbae508177646e58a828e6471e"
+        },
+        "property_sha256": "63184b0eadf682b4f3ad647c6c6163adce25becbe31e813883e35db420389357"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0005",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "eec2887353dfd7e376d20913e23df3d8bcb760ff5c96a5ae6dd2ea62110cff1e",
+        "output_sha256": "b8f3fed1c86e2e99028b16dd3ae1783960ce48eaa433a44677dbcddde9e8c798",
+        "receipt_sha256": "88039b197883cb74b0e9dbe4999b3d4a4cbf8173a66cb5764c7b6c7331662153",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "afb3ca8e910742a9ccef6c17aa8df79265da8eef8b4d1b2551a1da4e2ab90584",
+          "input_structure.mol": "a55eec8747d0e5dc25a49adeb310ddc0f9d21f52ed6753c9e6ebc9337588162c",
+          "job.inp": "f9ce74f6a5be6688c6ceedacb9ea8f930edf1ef599b81778781b82ba456d8dee",
+          "job.json": "eec2887353dfd7e376d20913e23df3d8bcb760ff5c96a5ae6dd2ea62110cff1e"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "b01f9d781b41e36051d45a8707b4fb20d2eb6c292cb0b1bd095910ac74aad13a",
+          "job.stderr": "d85e3237d6ad700f92818879b881e92d89f54fbd8a16cdf279af12270b6f23d2",
+          "job.cpcm_corr": "d6b58a0941fb3a83fd744d03d5b59c0befd9e5b864b9ecec683624e16e4cecf2",
+          "job.densities": "e577a690fcb77e22d7a361fe3769eb8abcf2fad509b293e61fa5546710933a17",
+          "job.property.txt": "d256902f88ae7ac833ff3e1d227d81247d647d29636234f6e35d109a8670c27e",
+          "job.densitiesinfo": "05d009d29863f6a31131bee5f88e6d1f1cf7106149b57740ba089fc6e183d691",
+          "job.gbw": "140f88475067e6f168c0293b4ec51d2b962729b3c0b021e4d6532153f20438e2",
+          "job.out": "b8f3fed1c86e2e99028b16dd3ae1783960ce48eaa433a44677dbcddde9e8c798"
+        },
+        "property_sha256": "d256902f88ae7ac833ff3e1d227d81247d647d29636234f6e35d109a8670c27e"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0001",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "2c432198dc584bd933f1a7fc18dbe20c209cfb17f70bc7d77e5b5fd7297381e1",
+        "output_sha256": "ab119b9d6d5eae1d7d37c906d2916b5458766c3f8bebf8c5cf04b980ff0654ec",
+        "receipt_sha256": "c35d006696541de7635723a3083832340e9af1a5b0675a5b5f3f33cbc1e797b6",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "1e47fb2c3a764fac32df36fd4edd566343739b232a801c56546ef68c8f2fdbc1",
+          "input_structure.mol": "f41c0c878f3b06cd8c17471b863d298e97d7d4e6cb9c848650f9d06280bb4799",
+          "job.inp": "036814a51e765f18f5e7a303d46c32ae9fe490007adc97fa9dc6b80dec388e4c",
+          "job.json": "2c432198dc584bd933f1a7fc18dbe20c209cfb17f70bc7d77e5b5fd7297381e1"
+        },
+        "output_sha256_by_file": {
+          "job.stderr": "da6c11ecb70c1a20493985f11247a6706534ece24a3822167988993f963e0015",
+          "job.out": "ab119b9d6d5eae1d7d37c906d2916b5458766c3f8bebf8c5cf04b980ff0654ec",
+          "job.cpcm": "f2dc9beb92bd699646370984868b172732a30b0eb8e846d3164470940df58c24",
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.densities": "c7a5afede031ab9ad37049c8921da0cd39ff81ca6af24cd5f3a4035204fad59f",
+          "job.cpcm_corr": "dac0f07f4fad586442ff3a90cc881fde402db99da522ea3ac6dcfd20e4aa354e",
+          "job.gbw": "110aaf206104b93439f79be8063a09955557178f951ecc85866112d637517c61",
+          "job.densitiesinfo": "16e2f2bbd8353cd81baa1c534d87f1ab5ced94a05d3409f671eeeed7c30814ca",
+          "job.property.txt": "4807d7ef06dac186703b7428f1e53f4842cfc0ce5ecde8ef6c1e4013925ee081"
+        },
+        "property_sha256": "4807d7ef06dac186703b7428f1e53f4842cfc0ce5ecde8ef6c1e4013925ee081"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0007",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "516ccbc3f62e411ade8b114b5e49bf4134f60f8fd06f7c04ce19169b66890720",
+        "output_sha256": "ba48738a78ddd9131912aca3107adf05e5e4966ba2f43f073be9f0df8ae5215d",
+        "receipt_sha256": "1332e490cff2c9b705d86fd4f031aab6ebfd6770da8a52486fb69321b64dc106",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "d6f4a6db95c58aa4de343f3d172569a0010c15c48a9b06d19a23c8ff7f7ca545",
+          "input_structure.mol": "7cce7ab309a98f3c0e8c4df677462323242cb873f119ec118858b8d9e4a0136b",
+          "job.inp": "aa7a1bffc027bcff37f08e06397330e70dda311d9c21bc21eab63a50d2b1ad8e",
+          "job.json": "516ccbc3f62e411ade8b114b5e49bf4134f60f8fd06f7c04ce19169b66890720"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "c89028040c3a7132e3ef113b06a16b23c634eb9e2c0849192b7f6ae380be2318",
+          "job.stderr": "7ada71c4ae3e7b8f22354495f3e6402bad5d16fecde35c41c0ea6d856b8ef1a8",
+          "job.cpcm_corr": "7c16e447ba3eabd1bd2c1574e2dab5d18c522cbe12cd283af7a2ddfec888a902",
+          "job.densities": "0e29bc5f164d442a9f317f03167cf5351c792903f6761a90d920c2616c5b414c",
+          "job.property.txt": "f2ac6c98195802b8f4c882fbaaddd54f034ad58534d85e9b0a35f71dec4daa0f",
+          "job.densitiesinfo": "938eb103e9d92188d40873feb21db68e9392f1af3bd17bdbc44e5c58d07827c3",
+          "job.gbw": "d1b207d754eb15096aefa53223c2acb17bef3c646efb474d8240a22af30aaedb",
+          "job.out": "ba48738a78ddd9131912aca3107adf05e5e4966ba2f43f073be9f0df8ae5215d"
+        },
+        "property_sha256": "f2ac6c98195802b8f4c882fbaaddd54f034ad58534d85e9b0a35f71dec4daa0f"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g856967f87a_f0003",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "db2b56492c5e88d39890c594c9831b63f15482ec41cec3837dde6ad8a7f77197",
+        "output_sha256": "0c6451bfc0a37c42f70e17c6f1109c8d1cdf0051ae1981511059fc4fc6bc5c41",
+        "receipt_sha256": "5e2c12508eedd41c23d1a978131cd1ec93ddc7a962d47a7f219cde408882cbd0",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "808fd2e6996c91141459b56ae54986b0522de0c6c74a231cac61acbec72d1d01",
+          "input_structure.mol": "a1a7130f8bff8ed933adfedae96276fba797a8a1a41f29b936020c53c10c43f1",
+          "job.inp": "ce5e1d813e3e9a907a99352ffc59309591c471b0ecd5044e2c7b94ed2662e6d1",
+          "job.json": "db2b56492c5e88d39890c594c9831b63f15482ec41cec3837dde6ad8a7f77197"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "e1eca6d77c667c92a8a1f429ceb54c74385b85b934d6442964c3739a272d18d0",
+          "job.stderr": "46962c2774345cd7a6431c6046ea2b009e7c099ee7577a604e61733b43ca6bf0",
+          "job.cpcm_corr": "782ab54af88ec401202fd0633b198017bc709bf3f50b30d90f1a1bc7fe9b9c56",
+          "job.densities": "87092d4b32bce1ca5b0e10628d263e9026910d2a74b7c819a98e75fc25481857",
+          "job.property.txt": "316f788b970ad2101177c7e2d83aaefc70c6619b6289d3268ee4622a1ec0b92d",
+          "job.densitiesinfo": "76ecc058828512d6897f539d5551fe8f9dc48fa89bc9fbe21f3954ba53d34f35",
+          "job.gbw": "869acfb8f9afdbdc44d8ad79b14426b8ee27e1a29e97c457a7943f7fbd057ad9",
+          "job.out": "0c6451bfc0a37c42f70e17c6f1109c8d1cdf0051ae1981511059fc4fc6bc5c41"
+        },
+        "property_sha256": "316f788b970ad2101177c7e2d83aaefc70c6619b6289d3268ee4622a1ec0b92d"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gcf3427e528_f0004",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "4e285e2d080e492b4fff34d28b4bb88dc5d59e40870de4acd84b7960ffa02676",
+        "output_sha256": "fef842cfd8ffd17bd4b16112954cead0bbd2b2c071f9b953f4da6e02a964cf96",
+        "receipt_sha256": "28aae6698eed472b84408dedf4f0fa15d71cb578b974e4a3f4486d7d1cd5609f",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "5d64c1718a6aba84347f644c9e18e59db7025eb89dbd64d7e1031a186ec4b51a",
+          "input_structure.mol": "f38668c86df68f9e491d056deadd7338b107baaff9bf32757177bcbca92a9462",
+          "job.inp": "13610bf363f27b7a9c00fabd6a81aebaf1af313ae35aa524a5f75b912c67dee0",
+          "job.json": "4e285e2d080e492b4fff34d28b4bb88dc5d59e40870de4acd84b7960ffa02676"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "91e10f3e3f53b6dd0831d48af556798a809a7e64c7d73c9ef7f522841b074514",
+          "job.stderr": "82e3089d0eac259a33ff915bf239bb4e928b0ce3536a07a6309ee339c661ea03",
+          "job.cpcm_corr": "0f445953b0acfde332574c2ed3424413c73cc9f0bffcbf00f330d19b53ce39d0",
+          "job.densities": "36268b769e6bf9eceddaf39e6453a773f8b732d1f834546f754d23eb63ad9e80",
+          "job.property.txt": "6ea0a3e69daa7272e0ac3499d52d78b8108d9e11d3a3cb971f35cc8ab8ce4aa6",
+          "job.densitiesinfo": "5f976efb1cce36d9300bedbcfc2f3db895252a64f3f96c9c1db521ca9cd3c822",
+          "job.gbw": "2cbf6b361493ae6908c2263c83a99d7fea38582216e7e7a58f48c15f5a228858",
+          "job.out": "fef842cfd8ffd17bd4b16112954cead0bbd2b2c071f9b953f4da6e02a964cf96"
+        },
+        "property_sha256": "6ea0a3e69daa7272e0ac3499d52d78b8108d9e11d3a3cb971f35cc8ab8ce4aa6"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gcf3427e528_f0002",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "9df0b5be7968d6bebaf517a2e1c245e11abc62cc753d75fdac5e4fe8ca3116ed",
+        "output_sha256": "2c8f09306835a3fe00dbe447b6a7790749dae1afc8d464b9c2e628d8355674da",
+        "receipt_sha256": "8bc0e8cb3b16a4aa39673e014f45d513cd5bde1680250c4249bae44ce84d3d33",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "b1858000670b520b8e5166a34f0575f3b84bde72bccdeebea98d607f07a943ff",
+          "input_structure.mol": "28178dbd9c531e4c9c933371f117f43f11aa6e10d0e3e2b760a05a0a33cfa876",
+          "job.inp": "570d58c5a61cd877c289941957788508cc8b624e1aa769218edbe6c8f6a1a9c3",
+          "job.json": "9df0b5be7968d6bebaf517a2e1c245e11abc62cc753d75fdac5e4fe8ca3116ed"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "eaa73e7c287f3abfe204ee863d9fe2ac2a634657dc4061bcfdeccc7854696fc5",
+          "job.stderr": "f14403cb81debca45e2eaec0ae354e09d498093508fe2ce07932215e22e437c5",
+          "job.cpcm_corr": "070e0ce7445a814446d3738b5507cebd4e36e68c9ded582d3d52d92e52ca615a",
+          "job.densities": "4c4ba32a5ff49e4c3baf4de1a2a06fc3f9348a2519bd62da38270bcc644881ca",
+          "job.property.txt": "616eb3ed5d7fe62cfa4e699449c34c2b69ebc88dcf8d4a579420688589ca01c4",
+          "job.densitiesinfo": "b6fa2f972dd5991348177da16991ac0717a9372d55a8fcdb956696eaec41568b",
+          "job.gbw": "e8f3a02f493f279a59c4090e19d7b1166974e00b194846cb51a9c30eb6ce1f04",
+          "job.out": "2c8f09306835a3fe00dbe447b6a7790749dae1afc8d464b9c2e628d8355674da"
+        },
+        "property_sha256": "616eb3ed5d7fe62cfa4e699449c34c2b69ebc88dcf8d4a579420688589ca01c4"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gcf3427e528_f0001",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "6e0657e155f91217b8dc3d0120e9ba32bcf99f3df12aaa39490ed6f9c8cb78a3",
+        "output_sha256": "c3aa668c332e24adabb7596501aa40b608b82776704cd5ec6eb03413fe90e9fc",
+        "receipt_sha256": "a3a15113716713439733fa200b5ba0d9b26dd18242cd775c80377920b1d713d8",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "61b228435d714509d5d05eacfa5bb35d580cc02d904b285885992c97bc9f457b",
+          "input_structure.mol": "c63bcc8d0806a00e410d8d632ebcc517f9b1b49d46bd5f00c2a680ab1716dc64",
+          "job.inp": "fa1867acb8824f406ec6f76f40e75856a1196660aab47d20ac0cb2fa23df8127",
+          "job.json": "6e0657e155f91217b8dc3d0120e9ba32bcf99f3df12aaa39490ed6f9c8cb78a3"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "2aedb2a1982e0bf92fb7f9d686e28eba60ad47db5558892d4cfe6a2b6fdb305c",
+          "job.stderr": "1bfd39260151f3401983768ff703c87d0abf2b1562b8f11fb3d9208369362c1b",
+          "job.cpcm_corr": "761082ffc5b046bfbea9fc6377f31e3507874e3824fdd9d2867e39fce646afad",
+          "job.densities": "506c18acbbe746e181356db9dfd9e6cc2dee91fcb609e2976629b361f8cbadc1",
+          "job.property.txt": "bef0a96b9c9fead4938fa9ec1038a018a08decbb35c065215e1e5e054045846f",
+          "job.densitiesinfo": "928263a0fcc253bbba7e530b1ea8f48a5d56ccb4be6ea7e89e628c3069ddd65b",
+          "job.gbw": "aee0b7a808bbf5bf1bcce0fe79f2250f1a961e27b113bc091e845bbc1b3d8de4",
+          "job.out": "c3aa668c332e24adabb7596501aa40b608b82776704cd5ec6eb03413fe90e9fc"
+        },
+        "property_sha256": "bef0a96b9c9fead4938fa9ec1038a018a08decbb35c065215e1e5e054045846f"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0003",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "030bd50c2e4cd5dc7007ee1c43b9c93d06464fc83f1b31b53ad992c0d242c5b4",
+        "output_sha256": "d21c1a6000ced60d28263bc8d8e8a07808203df07341a15007fe7594904974e0",
+        "receipt_sha256": "e0294c227321c18077c8f8301cbad318a233b709a4ec4ea2dfaff7a0a59ca177",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "input.xyz": "7cd0f9d770390e475a4dca10e0af7f2f8ad57dbea68b39e3dea59094d40a5785",
+          "input_structure.mol": "822e609f5c3c63a4597670968d4f99e0390932fc5d3e1f335434265fc9744ea8",
+          "job.inp": "ce323574dfb40c5b86b839ce8fc7acde7d780b476fbdc90843cb285c78d8bb2a",
+          "job.json": "030bd50c2e4cd5dc7007ee1c43b9c93d06464fc83f1b31b53ad992c0d242c5b4"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "a1120e7bf547ddbc101ffd8145441b888eec3576f5a903d783f2db4bcebe9e69",
+          "job.stderr": "c73f39d4a1f65c18d5789269f4478eb43964b1ac4b6d0be7d0459d28adb0839b",
+          "job.cpcm_corr": "65fa8aa0ca4c03711bf6ac55e2b7d894b597d121061cd73001698129a479c2a5",
+          "job.densities": "7659202b3d747144c66b844aa1ec1fddb2e494dbfd3e2d56fa9c8bfb46edd05e",
+          "job.property.txt": "88a6efce7b62b3ae3436025836547fb1567d496daced7ab4a59dfdaf133bf389",
+          "job.densitiesinfo": "a06930772ab3166c1fadc934fd50261e6c9bd17474c91be38df6d70d341cf9c5",
+          "job.gbw": "2cdd836dd142901629a0756654bb1546e9535a86c5e4db529e41f5b55999f885",
+          "job.out": "d21c1a6000ced60d28263bc8d8e8a07808203df07341a15007fe7594904974e0"
+        },
+        "property_sha256": "88a6efce7b62b3ae3436025836547fb1567d496daced7ab4a59dfdaf133bf389"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0002",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "39c42340ead40443729792e4ac288851519f0bbd49220db23be3ad309c03c386",
+        "output_sha256": "88262cbef82c384895fdd8e2e97f7752043fef5928e43a7febee28d269923fee",
+        "receipt_sha256": "2a3a7e672b641161b06299877c324d55eb1b0c9a32ae8d66d37c381d8a4a7a2d",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "input.xyz": "1da3148d24ab78fd85b37e4a685875a1bbe4a6d5e84dd5d342351c3abb10108e",
+          "input_structure.mol": "943137838d0ee46b9a2612764c48f930c4fd316a1024e55f39919583ee9b81cb",
+          "job.inp": "c417e3e44196fdfa8f852740ab061af004ae3192ef9efe39d311e4171b517b1e",
+          "job.json": "39c42340ead40443729792e4ac288851519f0bbd49220db23be3ad309c03c386"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "de5f8e728f368d6e3a2bcfd4317925f332ee99f1d0be6029173c8e86228a1a93",
+          "job.stderr": "e4c08c9222acfd7c62f82c21b163634c4d5722c4b81eff9d5819c446bad5a80b",
+          "job.cpcm_corr": "97d41e8c0fa968e5f55d66c8f2039daed0c9b262c12e73fd27e5adadd8ad2a5d",
+          "job.densities": "b434432939b80f9f736442ad44e9cbec0870c048fcb2cc3db561a3c8db519338",
+          "job.property.txt": "da8fc0f7306b6514fdf3e9fbd8d2d361b71e4b96fb4e03576c0a4dc1448dc115",
+          "job.densitiesinfo": "96261291d8f0997dff3fe1238061f0809e26f074bdd735ce1a10407656e06aba",
+          "job.gbw": "565d10d6badae3c92885784176287a36110cd7a3c6ec6d3a05646ce2a5d5c1aa",
+          "job.out": "88262cbef82c384895fdd8e2e97f7752043fef5928e43a7febee28d269923fee"
+        },
+        "property_sha256": "da8fc0f7306b6514fdf3e9fbd8d2d361b71e4b96fb4e03576c0a4dc1448dc115"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g3c9cd2a91f_f0001",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "effb38095c654db15a2b2cf53705c30229ddee437e97baec246f5ff30d19bc98",
+        "output_sha256": "f6130e839bccf0da84bb2ea49ef8a0ee13ff0d8bebb640e93e4efff4cacaf901",
+        "receipt_sha256": "3a97544de4138f7984ea3516aadc9124f9120b53f31c4093825d8a8fc9f240a3",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "input.xyz": "6ae508731bf3d096bc36aac37391136809d16813b91062cc9725e25a9246549c",
+          "input_structure.mol": "c0c9623a6ce82cf144382c01d85b70b847dbc417c25875c4d412bd4196c64a2c",
+          "job.inp": "ed9db30dcc2e229e65e7a94b37386f95e08ff91681bcf50c6ced227d98645acb",
+          "job.json": "effb38095c654db15a2b2cf53705c30229ddee437e97baec246f5ff30d19bc98"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "438aebbec50864fedb032d4b93ab60734445c6d7ed40c8e5931f85333b4df09b",
+          "job.stderr": "16c25e20041bf93dabc6b2a73bb2f6d4f90991c83c2f3023a0a38229c5f4535c",
+          "job.cpcm_corr": "70923241e202aa9ada3bbba1f89471a6af354afaa9d1fb92a20b384fa8c89308",
+          "job.densities": "70325c472db5d2f3383288fdf437b978145c3ca16e63e364c098c9c8aad9b871",
+          "job.property.txt": "4fd5712c0b3576a45db8bb4209cf6b11b590e7c1ac9d9d60e7c31ffd876d09c9",
+          "job.densitiesinfo": "c60f57022c879f96c25cd0f829b778185b08d9702169fafca59ea2de8385adc3",
+          "job.gbw": "8adfe8273e5afc6cfdf98ad6f2fd38fd823fbe49b601b20651cd6faf53c54859",
+          "job.out": "f6130e839bccf0da84bb2ea49ef8a0ee13ff0d8bebb640e93e4efff4cacaf901"
+        },
+        "property_sha256": "4fd5712c0b3576a45db8bb4209cf6b11b590e7c1ac9d9d60e7c31ffd876d09c9"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0001",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "7543ea55eab5873ffb6b8248e0cf16203ecfd1dc4e983e797dd4554a14025904",
+        "output_sha256": "cae6de0e55a281218d836893eee6116efb19d9be59c37bdf2269ba1a718b3f49",
+        "receipt_sha256": "3ff004235890288234e6a45dbe8af4931674bf6ba6bce270e0e02724ba12d8b8",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "input.xyz": "501f7855b2e6c467f12ba55006995aeccd0c52df12866e98715890d2ccd366f9",
+          "input_structure.mol": "c8d385501fccc74b97d55192f30691c89d6452ea81d315a7d49efc7e15750814",
+          "job.inp": "4e857d27ee8df567a96c3363093fe002c2d9df99a924f6102c27e76b78d7bb29",
+          "job.json": "7543ea55eab5873ffb6b8248e0cf16203ecfd1dc4e983e797dd4554a14025904"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "d3e54971d2dc2666c80219c182b4846a6a5ddebd5af8cbd2bdcffe0ce8ea76e6",
+          "job.stderr": "cd4db363bdfc5403bfaea4185d8af3f53d03d14adb09e5087e0c81bedfbf46b5",
+          "job.cpcm_corr": "9607a7f6fd33f6b2db324a750956d4e22bbf48ac50cb54e74fbb9758536c49fd",
+          "job.densities": "4e94be1f7882f30dcf70f9865b7ee0b990e7cd6948499093005cc1f374d7c024",
+          "job.property.txt": "2a7394a3d362a331d31d4585ff2beb571fb06fd236e94c7e962467c9c7e06e14",
+          "job.densitiesinfo": "c1d6de64eb69171f23f3b3a843ebb3138fd7dff07111f018be94607e4fbcdaad",
+          "job.gbw": "f4eb45fc93e547d7e0ba5f525fd73064fde594f2184338acd425af9d21723c49",
+          "job.out": "cae6de0e55a281218d836893eee6116efb19d9be59c37bdf2269ba1a718b3f49"
+        },
+        "property_sha256": "2a7394a3d362a331d31d4585ff2beb571fb06fd236e94c7e962467c9c7e06e14"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/gd19e73a760_f0004",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "e9177779ac85a517ebd1245b0787f4fc1a9b18786c3199422fbbc75688906202",
+        "output_sha256": "9dc84e593c81fb42244e4b973ec241416ffc589c8327b29ccc335220819bdd10",
+        "receipt_sha256": "c24cc610092360820980f52875c0d7c9f5e4764159c7f584d0c2d9aa3a580e26",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "input.xyz": "2723acb667e0a4b9275e2cccccc69651c0baf2b75c84a7bd9ffc579d45a3d341",
+          "input_structure.mol": "b09c8dd88b4efe1893aa53e78b788e03b8869266c61b2bbfd0b4f038a89c8c48",
+          "job.inp": "188bfc6bda6bd949c5940b02d95474e5ca6159a8b895e862238b99fa7457074e",
+          "job.json": "e9177779ac85a517ebd1245b0787f4fc1a9b18786c3199422fbbc75688906202"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "4230d5f2cd1fc7ce79d229d7e0be51fbe5191d8fb1657c4b34bbb397a1a2b8a8",
+          "job.stderr": "679cea92749f3064158b9912fa10abfd02e2231322a3807212ec6646444a255b",
+          "job.cpcm_corr": "1668893fbf644c81c8b0e3c2b8f663b0f980e3c168d84af88671afcd04734304",
+          "job.densities": "d8fb7c4bb09635b1d377a67d15296219b6bab38aedd1b7093f167fd86d245fee",
+          "job.property.txt": "bbcec1d99a8880b2cb349e5acaea73275090e725a0835cee70d3b1bd9c287d34",
+          "job.densitiesinfo": "b0b846dbf8c86e60cd4e23c3910341a538c0c53ddaecb56eb2ff1a9378e4e6ed",
+          "job.gbw": "f4d0e713daa5aa01a64b67a665976bd55eba08508e603bd773d1e07f662e46c2",
+          "job.out": "9dc84e593c81fb42244e4b973ec241416ffc589c8327b29ccc335220819bdd10"
+        },
+        "property_sha256": "bbcec1d99a8880b2cb349e5acaea73275090e725a0835cee70d3b1bd9c287d34"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/TMS_DMSO/DMSO_02_W01_trace_water_sensitivity/shielding/g3c9cd2a91f_f0002",
+        "stage": "shielding",
+        "method_fingerprint": "84f4b587173929e44b1b4a63541ea9bb89b3b0f6dff3078fb620ed87603aef03",
+        "job_json_sha256": "01ca86aee0f190c2ee69c7edb27ebd1a58593d26423c888673a896df0093c296",
+        "output_sha256": "923d6079181272c2b6a9ffabd97adedc66b59df492b474741a099eb0af3bdee5",
+        "receipt_sha256": "73c8d9a1b37ea5ca850ca14b80a2d8c9e152ef98f7f649530ad0571c320baee3",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "ac3cb3c622ebeaa1015e33dcc51648d19ecccabdda110f3d45d91ce13403aa28",
+          "input.xyz": "984a98d4337a9d0d67ebd6dd7b577798c7f8ee4a29d2e5501776460fd8693e2a",
+          "input_structure.mol": "009eea18ffa71e124293642aa120f18574b1e3ba4c930e5919904f88ef2d7fea",
+          "job.inp": "9521f7438321ab8909dcf589319dffa5a6d3fb80c726dd347a4c44c707151801",
+          "job.json": "01ca86aee0f190c2ee69c7edb27ebd1a58593d26423c888673a896df0093c296"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "6408462fd6f49c74b5d79744838587b61fad7575bf9438653da56437c1ab9cb2",
+          "job.cpcm": "6f18218d0cde23ecd951c22ad9fd1f8e5f56a9e04d105e43513ba551ca965ad5",
+          "job.stderr": "01a63df21e296bdb8afdc55ffdc20456fdba0184d4613123ffa3b9bf3251e8b2",
+          "job.cpcm_corr": "c02071015448af10594f3afb4ff94711f0e6d5f08f3e9b6068cd929867811a36",
+          "job.densities": "0d36fa37afa59fcd2f8f5405bdd664c615e2e5bb0d8a07f447c78184d94a0d48",
+          "job.property.txt": "aee70e19432c65206874d808e832620efa39ea3ab8d8ba66af96eef39669727e",
+          "job.densitiesinfo": "3c523da383e0bf668a3ed0010735b24256bbfb4c17bf05f18a7788acbeab6ef8",
+          "job.gbw": "16a8ac1b2457a63c932db39329fe08cca4c02a2112b3944a6044e8748be4f5ab",
+          "job.out": "923d6079181272c2b6a9ffabd97adedc66b59df492b474741a099eb0af3bdee5"
+        },
+        "property_sha256": "aee70e19432c65206874d808e832620efa39ea3ab8d8ba66af96eef39669727e"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0008",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "0112b556c0df7f43bc422aaca2d6ac50fdf7b6d826cd4f500fb6427aa397425d",
+        "output_sha256": "b0c8899b152de5a172f6fe499d4b10c115d3655dfa18760c1e9b654d313e2ee0",
+        "receipt_sha256": "78212f5016f517efc6113a5a436e04c96dec60983e4f1aa1887530bfb6d4d974",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "fa0cfede22be5e8766f373410e4842670768dd14986ad8c5e8a7ad7528933c4c",
+          "input_structure.mol": "ba1d0e0f7e16d2f369226e35575dfba10897c14e90e66682c9ed561e4ed18ba4",
+          "job.inp": "344f4106df8aeee02c1a77dd2d9b30a0fcd61c819a93bd1622d34fcbdf20131b",
+          "job.json": "0112b556c0df7f43bc422aaca2d6ac50fdf7b6d826cd4f500fb6427aa397425d"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "53678f76b6fe272aee4925b75d98f0ee295f2ff7d59295cc4f698921e027066f",
+          "job.stderr": "63959e086af7bdc27758fdf4eadb9d4565bcba9d94921915866c07c32ef42ca8",
+          "job.cpcm_corr": "583ad430a5d99f6ca4d8857d360ce1f5f30e396a4ffdf1e712920bd98d124bc7",
+          "job.densities": "28ff14e3a607c7fad84bbf41be92e6fb8f91e979a1ba73a119b99765b9ff0ee6",
+          "job.property.txt": "8fafc77a96322d09a2b46756a141323f37ba1a3eea4c393084c5234ed2da7d5b",
+          "job.densitiesinfo": "e09f9726c1808278f03c568271a854dd9d77839850a8dbb8c97810bc1ea72fbb",
+          "job.gbw": "339bf1fe6723a373641dbe505d190e10975e04c8a156a012339f83b553ada902",
+          "job.out": "b0c8899b152de5a172f6fe499d4b10c115d3655dfa18760c1e9b654d313e2ee0"
+        },
+        "property_sha256": "8fafc77a96322d09a2b46756a141323f37ba1a3eea4c393084c5234ed2da7d5b"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0002",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "14b0dc6d90a7f37976d234d65a319fa84bc934ece3056c848c7579049bec5a4c",
+        "output_sha256": "9a31b82da45ffd586a28407799a57184f7c43d026e5ff44f8e42c4ddc71886bd",
+        "receipt_sha256": "b0f7072eae0465db55826ad7ebd209234aa8028b96817e1891fe63c145e86db6",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "72221661de752c2fe880e37970778ef1b515781537950eff8d8b2d215eeec09b",
+          "input_structure.mol": "fcee142469e3c16cc7bdf3a81f259e80b07d8c63b9910433304b3e3fd49d17ac",
+          "job.inp": "1987ad389e1912d0aa8a6cf9ad245354808f8a45edaa4628ce08a087a85d44d1",
+          "job.json": "14b0dc6d90a7f37976d234d65a319fa84bc934ece3056c848c7579049bec5a4c"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "5e2436c516e7856c475dc5638cf3547e504050c7d12c61f721629fe6a1fb0dc3",
+          "job.stderr": "0304a3786b9270d067f3b7fe8840136c20d9f2cd2d712a58071a05c6fec993a9",
+          "job.cpcm_corr": "edcfe596cbd8c50e4bf9e396db58b906218e0741ee63d9032b62ef9744cf4131",
+          "job.densities": "4c0f001f2a9bc3f8b8a909d6afc0cf4c0c9c71ffc4f6da82dae80bbefc7f8f3f",
+          "job.property.txt": "45049aea8bc3bc359f2fb502955efc17bcbfacd3e9b52b2bd74f45b0d9c4be1f",
+          "job.densitiesinfo": "3d1aebffde1d6ce7d320b5c5bb41e4572cbfff6d028566ff92160dd3622e016c",
+          "job.gbw": "5e80592fa537069d38045d2b035b3a50685053594d7f473f46702062acb40d3d",
+          "job.out": "9a31b82da45ffd586a28407799a57184f7c43d026e5ff44f8e42c4ddc71886bd"
+        },
+        "property_sha256": "45049aea8bc3bc359f2fb502955efc17bcbfacd3e9b52b2bd74f45b0d9c4be1f"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0006",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "f719ef02401c7697e3f19d38ced0a58c791e4c24c26292d4cf2b971b29f11c61",
+        "output_sha256": "a65e387133416af8029dd1172213a969ffd61f7ecdb221a2cd859644cbfa592e",
+        "receipt_sha256": "5b9b80669ca11bd03915c7e876f434c0618e6037f144a130cf9f5c231f42aac6",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "02593d5fe62858ef02d5968fd54d9e7887c379618824062679f87dca3b4abdaf",
+          "input_structure.mol": "6186211bb4a57b29c983fe3ef0f1d6743abb969336d6b8772204ad63611ca82f",
+          "job.inp": "942a47f95c134dee7acde36ff38521eb21bc539d7cf0110957c680db2357432f",
+          "job.json": "f719ef02401c7697e3f19d38ced0a58c791e4c24c26292d4cf2b971b29f11c61"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "bb6d938fe69275b6be9f2521be76c5ad3b544060676c857986c82379d3b0c018",
+          "job.stderr": "a91577a448dcd476d2b71d42d4b2e78ac227950a9c059df1ec683cef4300015c",
+          "job.cpcm_corr": "58b1bee8820b536d38b65d023c570e46852682baeab9e7b617eed76e49ddb1d6",
+          "job.densities": "fe3b80130500b110b0edebca74e824f92434469379e4f09110382f261417e6e7",
+          "job.property.txt": "b1afb45f9b1cdde0b6c7bd37dcad554f28b0655a414a068aa6ab01283364cb7c",
+          "job.densitiesinfo": "26e23d42a28aa9d848445fc7638fc315dcec3a340391a8e5064c15e86e37c496",
+          "job.gbw": "2e9883dabbb6d05292d544bb8d0b5879d4b91f067b002451bc5af1f2be48cf68",
+          "job.out": "a65e387133416af8029dd1172213a969ffd61f7ecdb221a2cd859644cbfa592e"
+        },
+        "property_sha256": "b1afb45f9b1cdde0b6c7bd37dcad554f28b0655a414a068aa6ab01283364cb7c"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0005",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "6f034f6b7f34e124b7428b4ec06d39cbafc605b09169f69e03237c571d85b79f",
+        "output_sha256": "94ff0d650ea4d37ddbc4e46f11e4b49470ff272151af60822cceb062a7a92717",
+        "receipt_sha256": "e5bab0e9f7570a85882a65f83bec32031e1c22708e66ed2453143ddea02f7e36",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "afb3ca8e910742a9ccef6c17aa8df79265da8eef8b4d1b2551a1da4e2ab90584",
+          "input_structure.mol": "a55eec8747d0e5dc25a49adeb310ddc0f9d21f52ed6753c9e6ebc9337588162c",
+          "job.inp": "6d3c0f5fa2403c2bd67c0bbb7ba88f5941d908e4b5f73a956d2e5236ba16bd0d",
+          "job.json": "6f034f6b7f34e124b7428b4ec06d39cbafc605b09169f69e03237c571d85b79f"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "29a995ccb901157b1d55b791ab65531be4ffc646f64ca13700d71be9ed7df33e",
+          "job.stderr": "442befcb1b6e7ba18d2af748d25983e357d956c9374bbf70fe8a1ce8cdf974c4",
+          "job.cpcm_corr": "addd866cf95660d9b4e4c069049cd6cdc43d50d4052147d02b50ba7ca7b842d5",
+          "job.densities": "ef8ef156cc38788b1b0d1cdf5ed5309d7e66fcfead715c0139b5eb5f6eb3b41d",
+          "job.property.txt": "634b96fd62858f5219927350e7b027b72162ec9401d3dcaa41af2b113982638b",
+          "job.densitiesinfo": "ada329906377d1327addd1970904550c4bcd1e5907baaf3c346e82b5de6a99e8",
+          "job.gbw": "fcb503026a99dc4d6ee371a066beba43de9eda20d6da2e5907ab61471d515e53",
+          "job.out": "94ff0d650ea4d37ddbc4e46f11e4b49470ff272151af60822cceb062a7a92717"
+        },
+        "property_sha256": "634b96fd62858f5219927350e7b027b72162ec9401d3dcaa41af2b113982638b"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0001",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "8efc949de18a35b1b5ce07c180b549debb3cc70f68b63ccadf0487cc196cd478",
+        "output_sha256": "fd38730ea09d95d94d409cc910e6e9cdf7949b62143ee88ff8e557d252123309",
+        "receipt_sha256": "45905de377cf9c3900b656a655f11b4371752a03137be19de8a02abb48715c92",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "1e47fb2c3a764fac32df36fd4edd566343739b232a801c56546ef68c8f2fdbc1",
+          "input_structure.mol": "f41c0c878f3b06cd8c17471b863d298e97d7d4e6cb9c848650f9d06280bb4799",
+          "job.inp": "762c904771946a1dff977b8850ff4e10974074a1cb89b2891dada94154e3a739",
+          "job.json": "8efc949de18a35b1b5ce07c180b549debb3cc70f68b63ccadf0487cc196cd478"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "7a4f8982de1d543f423e3f0b9cb4572bc50c972f7d5fcfef6c7aacbb30df342a",
+          "job.stderr": "25d150affa7bd2770938762d39af6a32f617de4e57e865fd1c8a76593a96a26f",
+          "job.cpcm_corr": "4c1a1c340c5f4b93a615ee3ab284caa900d4839e06771193634af30c9074b9d4",
+          "job.densities": "92d59f90e0d85dc4321cd7959c4cabffdaef9e0327ba47494a577015c9fb53ed",
+          "job.property.txt": "28b2a3645a594c14cdb3c616f929a3d370b08fdd4c8ec852fc0e70a1e5ade9fd",
+          "job.densitiesinfo": "ac5aabe23cee9ea7a81714fe27134bac1d8c6c6cb096109f4e312fc1d8d7be0a",
+          "job.gbw": "4d54300c26b3eb7421a8302a11809c91a9dd88f07ecb89e47fade589f1aa8eb6",
+          "job.out": "fd38730ea09d95d94d409cc910e6e9cdf7949b62143ee88ff8e557d252123309"
+        },
+        "property_sha256": "28b2a3645a594c14cdb3c616f929a3d370b08fdd4c8ec852fc0e70a1e5ade9fd"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0007",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "54a9df2a082d2fd0bdfe1c3d844076f131c25008e1c6ff65fc0f82f2fb01f8b0",
+        "output_sha256": "8f0417258e0a9a96590fa86c8fdde34a1f845ab2a5e3f4414a9070429430fe31",
+        "receipt_sha256": "4f4af1d8073006c12bec5937b1aca0a147577ba5389f16739322abe640fdecc7",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "d6f4a6db95c58aa4de343f3d172569a0010c15c48a9b06d19a23c8ff7f7ca545",
+          "input_structure.mol": "7cce7ab309a98f3c0e8c4df677462323242cb873f119ec118858b8d9e4a0136b",
+          "job.inp": "976e15e4e566b2c22d70d31fdf5ee6a9e3ed5eeb5bf878e049ce741f19fa91d1",
+          "job.json": "54a9df2a082d2fd0bdfe1c3d844076f131c25008e1c6ff65fc0f82f2fb01f8b0"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "60523c792c7be5da002acf7c3194cf5dc5577d917141a9e2bdfd29e70069aa27",
+          "job.stderr": "b06ba0b6caf66717865dd5e175ce53e0bb144927d37e34de35d48224917aa844",
+          "job.cpcm_corr": "d20d7bbe8eb12c8d6db871cfa5b44b19eb7153a90c9a105bada2636627f2b1c6",
+          "job.densities": "afea2c8669397bf6d628cde9e9afa157ac00a60195e836271979c21ed86e81fe",
+          "job.property.txt": "a9015738d46200e65d7c78d5f9fdc7a4c2de840cf7dd06e3d97d6c747c793a76",
+          "job.densitiesinfo": "f38bab05a5a63b038920fba42bae6d535fce6811947566eb4ddc68a9d190d597",
+          "job.gbw": "fd8a92e6d2e032613386dc6f17483cdcbe10689b33de814b872403331de367a6",
+          "job.out": "8f0417258e0a9a96590fa86c8fdde34a1f845ab2a5e3f4414a9070429430fe31"
+        },
+        "property_sha256": "a9015738d46200e65d7c78d5f9fdc7a4c2de840cf7dd06e3d97d6c747c793a76"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/g856967f87a_f0003",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "c72e1036eaa9e066aecb367ca30dca6bdedaab0ada0669bb2f0519f87d323b33",
+        "output_sha256": "e0d1b7f77aead75a23606d17f8f4345672c61d73b6444707f660f451d5ee8066",
+        "receipt_sha256": "d22b8389a57b79a19277f4fa1f2f3588551e26c8b92c35933a64521057a9d22d",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "808fd2e6996c91141459b56ae54986b0522de0c6c74a231cac61acbec72d1d01",
+          "input_structure.mol": "a1a7130f8bff8ed933adfedae96276fba797a8a1a41f29b936020c53c10c43f1",
+          "job.inp": "7ceb9e5ec0120710aa9e83e65e4a9ab564ee1ed247eaa606420c648b3551fbd2",
+          "job.json": "c72e1036eaa9e066aecb367ca30dca6bdedaab0ada0669bb2f0519f87d323b33"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "3b6b55136de4c4cc9c7d356066f213a44b4c88d64e5872c8920852d6df6e36ae",
+          "job.stderr": "6dd3a35137d1372de75a39d54bba43fc53bb1d926f3805ceb80ce9063caa13eb",
+          "job.cpcm_corr": "dc7ff8c59e447ca46dea86954e701249c3aa6ae277efe132f75dc5bac73896dd",
+          "job.densities": "f804275cf0523cb965b457f52f84042aadff19323c1e582a68134a351be2099b",
+          "job.property.txt": "27bda7a2a7db9fa7404607c65fde550f1a3deee9d8bd22e715b8a13a51ab8714",
+          "job.densitiesinfo": "988bf7d6797d3e67e061e30ba4b91a9a9b0d7242e598d69908e89f77711fc9d7",
+          "job.gbw": "14f8ca7af1eb428f6894b90a1cdc44121893b38173a73009d0c1495a7ae036f1",
+          "job.out": "e0d1b7f77aead75a23606d17f8f4345672c61d73b6444707f660f451d5ee8066"
+        },
+        "property_sha256": "27bda7a2a7db9fa7404607c65fde550f1a3deee9d8bd22e715b8a13a51ab8714"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/gcf3427e528_f0004",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "d0f4f8c49ac02b58f85e42a0face438924ff971358fd42caf3883d1bfcd15fe8",
+        "output_sha256": "13c6294b136452e80e3f878cfbd432074a12423b0d30d2126f12b4ef2f1ec1eb",
+        "receipt_sha256": "a236309df7924d5ffa91330d5f07a11a8c5092765700c4af70fa45c24fa812bf",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "5d64c1718a6aba84347f644c9e18e59db7025eb89dbd64d7e1031a186ec4b51a",
+          "input_structure.mol": "f38668c86df68f9e491d056deadd7338b107baaff9bf32757177bcbca92a9462",
+          "job.inp": "f988461b3739a9554f8247c1a778032bdf0831396cc16f52e8c62cb14942119c",
+          "job.json": "d0f4f8c49ac02b58f85e42a0face438924ff971358fd42caf3883d1bfcd15fe8"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "3444a05267f44402b0ca42782d603f142d5c1e3f1d90ee9f0ee8a08ca329fc74",
+          "job.stderr": "e0a0fd93402bee59de29732dcc020ac8fb8fd51ff44acabf3c93d98f37258f40",
+          "job.cpcm_corr": "32e9e63f158de748b03a3961131e140e45f1e2ef8a492b5654367f0098711725",
+          "job.densities": "ef49e6c50bf2bb27adb3bd6a372cf1baae38ed21601a31ca02ba24a806aaf491",
+          "job.property.txt": "afb440cb23fcfba371b916bdbacc293cd083a2e0b54bab561818126a8c5cb12a",
+          "job.densitiesinfo": "5b569bea42af8d7fb828a35d7686f99ef02d847caad333f853371f5854be0301",
+          "job.gbw": "69aedc3c23981ffbf4d413ed927fe70837495d67e68a7b3f4e21dd5406296ac4",
+          "job.out": "13c6294b136452e80e3f878cfbd432074a12423b0d30d2126f12b4ef2f1ec1eb"
+        },
+        "property_sha256": "afb440cb23fcfba371b916bdbacc293cd083a2e0b54bab561818126a8c5cb12a"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/gcf3427e528_f0002",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "1842443b59c665377f870acd2c0d52377a0de04648fdd37e954f71c28993de57",
+        "output_sha256": "2c3d1b7212f776b0b6fa8cab94c68f4f52dfaee1cefc903129d26347af5107b9",
+        "receipt_sha256": "9ae88b7087d49eab5b974affc564042f5a8798dd306dd8e82cd3b1b2dfc8d0ae",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "b1858000670b520b8e5166a34f0575f3b84bde72bccdeebea98d607f07a943ff",
+          "input_structure.mol": "28178dbd9c531e4c9c933371f117f43f11aa6e10d0e3e2b760a05a0a33cfa876",
+          "job.inp": "609ad6227b1f10717802713e2f78a2c7295a81f2c1ebd962e969670262bca87d",
+          "job.json": "1842443b59c665377f870acd2c0d52377a0de04648fdd37e954f71c28993de57"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "952a6839eb656852f369ca184301db989bf02c1da18fbf1c06f77bbca49b0443",
+          "job.stderr": "8437eca20744268e85ca29a9003caeaf57818b666244b5051618c82292478a34",
+          "job.cpcm_corr": "dfd656941ebafed2d08294a16b21bea91c695cc62ac243ab9e55cd94320791e0",
+          "job.densities": "991af2a621560a8ba9f640de308bc457981c52874064ace1ef5922230862614d",
+          "job.property.txt": "3781f127902481ab6149afcff307eb9395a0607ecba0b37c49a40d223b79a3e8",
+          "job.densitiesinfo": "12fb4e922a7ae1ca6223ae56fc3a3e5ff3ad7a65743b0a5dca31b3e34d1c9f93",
+          "job.gbw": "6f0bd433359e8a1b8edee06531ada39828e0dc4da17883d4994020c878bb2033",
+          "job.out": "2c3d1b7212f776b0b6fa8cab94c68f4f52dfaee1cefc903129d26347af5107b9"
+        },
+        "property_sha256": "3781f127902481ab6149afcff307eb9395a0607ecba0b37c49a40d223b79a3e8"
+      },
+      {
+        "directory": "jobs/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/j_PBE0_pcJ2/gcf3427e528_f0001",
+        "stage": "j_PBE0_pcJ2",
+        "method_fingerprint": "f3009d95d8565e83befe49570c59ffc0026c70ca3424fd49e57d319bff881e79",
+        "job_json_sha256": "cf2bf5e48cbf9e84191e4acd88da3a6be0047482ac1fa60b0dce6ee9f24543e5",
+        "output_sha256": "48a0a4c1fa535b292f7ce6579d79c5c3caa97bf81a728525d5158b53b968747d",
+        "receipt_sha256": "1632a5b7713261f678486876f3c5ea4e98138f4257cee13cd52f31ff8bf85de0",
+        "actual_orca_version": "6.1.0",
+        "input_sha256": {
+          "atom_map.json": "f4d76e68332b216a8cba6b32691901ee0c102c5c21d8120309c9a6be8e799233",
+          "input.xyz": "61b228435d714509d5d05eacfa5bb35d580cc02d904b285885992c97bc9f457b",
+          "input_structure.mol": "c63bcc8d0806a00e410d8d632ebcc517f9b1b49d46bd5f00c2a680ab1716dc64",
+          "job.inp": "f1469b5dff8e0d5076c196f3fa99ca8f5de2a439e60ba09c9272850df89f21a9",
+          "job.json": "cf2bf5e48cbf9e84191e4acd88da3a6be0047482ac1fa60b0dce6ee9f24543e5"
+        },
+        "output_sha256_by_file": {
+          "job.bibtex": "a04d198e20a794371ab1a876ec6bbcb2f631c4bd414d9870f11b0e8cd2e4e38d",
+          "job.cpcm": "3e7ef62412ec68e957447d498bb401a3bb7b613faf07fa63d10888189ec15a0e",
+          "job.stderr": "6f46e0f686c103cba0ffa5767d40ae1d594ca8a14ab0cc7ac0c87ce608e7b459",
+          "job.cpcm_corr": "0561f41e7b69bdcb972dbe33f8d1d4e9874f8e83f1ec16827c751efca8216d95",
+          "job.densities": "e1042c89f97c20f2be20c922708f3f93b0b31c3d69d86272abb41270e0eecb4c",
+          "job.property.txt": "51723ade0fc819f499e6f49abefe10d9661addc3a7a29a1476439b29668b63db",
+          "job.densitiesinfo": "dc6118c1e92f1ed5e37b04abcbeffc5280881864561eaeb525930d3c3a761996",
+          "job.gbw": "09d0ae8fce76a9b37e423c607018fd29fab7c9dc67d6fe497aa25ac85b622602",
+          "job.out": "48a0a4c1fa535b292f7ce6579d79c5c3caa97bf81a728525d5158b53b968747d"
+        },
+        "property_sha256": "51723ade0fc819f499e6f49abefe10d9661addc3a7a29a1476439b29668b63db"
+      }
+    ],
+    "frozen_ensembles": {
+      "target": {
+        "path": "results/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/PBE0_pcJ2/exploratory/20261118T065042_005758Z_0280389a/target_ensemble_snapshot.json",
+        "sha256": "e10aab8ec4a136e5b79accc425cf4e20a7980d3e433b38c42fc7417ab06d5426"
+      },
+      "reference": {
+        "path": "results/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/PBE0_pcJ2/exploratory/20261118T065042_005758Z_0280389a/reference_ensemble_snapshot.json",
+        "sha256": "e3d1e5ba721c577d7e4739ebbab06869e375b5c3ffbf42f673bff7fc318adaa4"
+      }
+    }
+  },
+  "output_directory": "results/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/PBE0_pcJ2/exploratory/20261118T065042_005758Z_0280389a",
+  "result_path": "results/506b752fd26a303f/F2_S19_rep_R__DMSO/DMSO_02_W01_trace_water_sensitivity/PBE0_pcJ2/exploratory/20261118T065042_005758Z_0280389a/prediction.json"
+}
